@@ -178,3 +178,7 @@ weighting, the secret scanner and one test per security fix.
 ## Built with
 
 Python · [Claude API](https://docs.claude.com) · Todoist API · pypdf · pytest · Bandit · pip-audit
+
+---
+
+Made by **Saif Alrefay** · [@SaifMHAlrefay](https://github.com/SaifMHAlrefay)
